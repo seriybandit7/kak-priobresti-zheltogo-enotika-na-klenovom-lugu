@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seriybandit7.github.io/kak-priobresti-zheltogo-enotika-na-klenovom-lugu/sitemap.xml
